@@ -1,0 +1,16 @@
+[package]
+name = "hfmes"
+version = "0.1.0"
+edition = "2021"
+description = "High-Fidelity Multiphase-Electrochemistry Solver: fully coupled implicit DFN-type Li-ion cell model"
+license = "MIT"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+
+[profile.test]
+opt-level = 3
